@@ -9,3 +9,7 @@ Native Okta CSV and nested JSON adapter: 14 total Node tests passed, including s
 ## v0.2.0 candidate
 
 19 Node tests passed (including 5 new checks for source tagging, export/reimport, deterministic 30-day dataset, cross-source filtering and bounded UTC buckets). Syntax checks passed for app, worker and theme adapter. No real data used. Browser interaction, responsive layout, exports and runtime network/CSP verification remain pending (local Chromium binary unavailable). No production deployment of v0.2 performed.
+
+## v0.2.1 cache compatibility
+
+v0.2 browser preview smoke tests passed (sample, date/source/search filters, clear-data, theme persistence, homepage and existing project routes). Production initially served new markup with older cached app.js; v0.2.1 versions all HTML asset references, imports and worker URLs together. Browser import/export UI, mobile and comprehensive network QA remain pending.

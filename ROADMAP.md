@@ -10,6 +10,10 @@ Maturity: prototype. Purpose: help an authorized investigator reconstruct an act
 - Mark server-like user agents as heuristics only, never discard those events. User selects actual network or device evidence; label uncertainty. Optional offline user-supplied CIDR/ASN mappings; no outbound IP enrichment by default.
 - Source-specific fixtures must be synthetic. Verify full timezone normalization, unknown/malformed records, counts, accessible interactions and redacted exports.
 
+## v0.2 candidate
+
+- Deterministic [30-day investigation sample](SAMPLE.md), source tagging/filtering and matched-event source distribution, selectable UTC date buckets, and theme/provenance components. Native provider coverage beyond Okta remains planned.
+
 ## Native provider adapters (planned, not implemented)
 
 1. Google Workspace Admin SDK Reports Activity: flatten each events[] member while retaining a shared parent ID and source timestamp; map actor email/profile ID, application, event name, resources, observed IP and explicitly supplied status. Test Login, Drive, Admin and Token event families. [Schema](https://developers.google.com/workspace/admin/reports/reference/rest/v1/activities/list).

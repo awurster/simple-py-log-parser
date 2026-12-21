@@ -127,3 +127,18 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# Investigation data stays off-repository; use intentionally reviewed synthetic fixtures.
+private/
+data/
+cases/
+exports/
+*.csv
+*.jsonl
+*.ndjson
+*.xlsx
+*.zip
+*.pdf
+loglab-events*.json
+*.har
+.env.*
